@@ -1,0 +1,18 @@
+[
+  {
+    "name": "developer.mozilla.org/en-US/docs/Web/CSS",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS"
+  },
+  {
+    "name": "www.w3.org/Style/CSS",
+    "url": "https://www.w3.org/Style/CSS/"
+  },
+  {
+    "name": "caniuse.com",
+    "url": "https://caniuse.com/"
+  },
+  {
+    "name": "web.dev/learn/css",
+    "url": "https://web.dev/learn/css/"
+  }
+]
